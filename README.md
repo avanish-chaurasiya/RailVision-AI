@@ -104,3 +104,7 @@ No dataset, model checkpoint, raw user video or credential is committed. This re
 ## Milestone 2 — dataset preparation and exploratory training
 
 See [dataset preparation instructions](docs/dataset_preparation.md) and [Colab notebook 02](https://colab.research.google.com/github/avanish-chaurasiya/RailVision-AI/blob/develop/stage1-dataset-prep/notebooks/02_railway_dataset_and_training.ipynb). The new dataset audit accepts an authorized YOLO detection ZIP or directory, checks annotations and duplicates, remaps case-variant class IDs, generates EDA tables and creates a normalized dataset only when no blockers are found. No actual railway training dataset or custom checkpoint is included. Run `python -m pip install -r requirements-data.txt` for this workflow and its integration tests. Training stays explicitly opt-in after manual review.
+
+## Milestone 3 — potential leakage screening
+
+[Notebook 03](https://colab.research.google.com/github/avanish-chaurasiya/RailVision-AI/blob/develop/stage1-leakage-screening/notebooks/03_dataset_leakage_screening.ipynb) and [leakage-screening notes](docs/leakage_screening.md) use the existing prepared audit and build a separate cleaned copy. Matching filenames, similar difference hashes and optional confirmed sequence IDs are grouped conservatively; lower-priority split members are quarantined from the copy and remaining classes are re-audited. Neither independent sequence coverage nor safety compliance is implied, and actual fine-tuning remains disabled until review.
