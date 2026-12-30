@@ -1,0 +1,4 @@
+# Target API family: Ultralytics 8.x (YOLO11); no model weights are bundled.
+ultralytics>=8.3.0,<9
+opencv-python>=4.8,<5
+numpy>=1.24,<3
