@@ -1,0 +1,20 @@
+# Local environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+kaggle.json
+# User data, weights, and generated artifacts
+data/
+datasets/
+models/
+outputs/
+runs/
+logs/
+*.pt
+*.onnx
+*.engine
