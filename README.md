@@ -100,3 +100,7 @@ The geometry/reporting tests require only Python. The codec smoke test uses Open
 - [Ultralytics training documentation](https://docs.ultralytics.com/modes/train/)
 
 No dataset, model checkpoint, raw user video or credential is committed. This repository is public; keep such material out of commits. Review upstream software/model and dataset licensing before publishing weights, using third-party assets, or planning a commercial submission. A project license has not been chosen; the repository's public visibility is not a grant of rights to redistribute third-party material.
+
+## Milestone 2 — dataset preparation and exploratory training
+
+See [dataset preparation instructions](docs/dataset_preparation.md) and [Colab notebook 02](https://colab.research.google.com/github/avanish-chaurasiya/RailVision-AI/blob/develop/stage1-dataset-prep/notebooks/02_railway_dataset_and_training.ipynb). The new dataset audit accepts an authorized YOLO detection ZIP or directory, checks annotations and duplicates, remaps case-variant class IDs, generates EDA tables and creates a normalized dataset only when no blockers are found. No actual railway training dataset or custom checkpoint is included. Run `python -m pip install -r requirements-data.txt` for this workflow and its integration tests. Training stays explicitly opt-in after manual review.

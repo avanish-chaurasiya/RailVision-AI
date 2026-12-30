@@ -9,8 +9,8 @@ Polygon = tuple[Point, ...]
 DEFAULT_ZONE: Polygon = ((0.45, 0.40), (0.55, 0.40), (0.93, 0.99), (0.07, 0.99))
 CATEGORIES = {
     "person": "human",
-    **dict.fromkeys(("bird", "cat", "dog", "horse", "sheep", "cow", "elephant", "bear", "zebra", "giraffe"), "animal"),
-    **dict.fromkeys(("bicycle", "motorcycle", "car", "bus", "truck", "train"), "vehicle"),
+    **dict.fromkeys(("animal", "bird", "cat", "dog", "horse", "sheep", "cow", "elephant", "bear", "zebra", "giraffe"), "animal"),
+    **dict.fromkeys(("vehicle", "road_vehicle", "bicycle", "motorcycle", "car", "bus", "truck", "train"), "vehicle"),
 }
 DEFAULT_CLASSES = frozenset(CATEGORIES)
 

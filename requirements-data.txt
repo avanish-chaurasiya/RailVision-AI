@@ -1,0 +1,3 @@
+# Additional dependencies for the dataset audit/preparation workflow.
+PyYAML>=6,<7
+Pillow>=10,<13
