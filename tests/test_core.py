@@ -38,6 +38,9 @@ class GeometryTests(unittest.TestCase):
         self.assertEqual(result.category, "other")
         self.assertTrue(result.advisory)
 
+    def test_custom_normalized_animal_category(self):
+        self.assertEqual(assess(Detection("animal", .8, (40, 40, 60, 85)), 101, 101, DEFAULT_ZONE, 40).category, "animal")
+
     def test_invalid_detection_and_speed(self):
         with self.assertRaises(ValueError):
             Detection("person", 1.1, (0, 0, 1, 1))
